@@ -67,7 +67,7 @@ def greedy_sampling(groups,d,updated_sampling,hf_fun,n,seed=None):
             last_values = [sample[-1] for sample in updated_sampling[g_idx]]
             avg_fitness_per_group.append(np.mean(last_values))
             std_fitness_per_group.append(np.std(last_values))
-            continue  # Skip the rest of the loop for this group
+            continue
 
         if group.ndim == 1:
             group = group.reshape(1, -1)  # convert 1D to 2D
