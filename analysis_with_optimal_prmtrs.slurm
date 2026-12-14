@@ -33,7 +33,7 @@ SEED=$((SEED_INDEX + 1))
 
 echo "Running: $TEST_FUNCTION | $SAMPLING_METHOD | Seed: $SEED"
 
-# Load generic modules (no institution-specific ones)
+# Load generic modules
 module load python/3.9
 
 # If using conda:
